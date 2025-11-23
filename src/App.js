@@ -6,9 +6,9 @@ import "./App.css";
 export default function InventoryPredictor() {
   const [products, setProducts] = useState([]);
   const [predictions, setPredictions] = useState([]);
-  const [loading, setLoading] = useState(false); // loading state
+  const [loading, setLoading] = useState(false); 
 
-  // Fetch products from API
+ 
   useEffect(() => {
     const fetchProducts = async () => {
       try {
